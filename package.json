@@ -45,8 +45,9 @@
     "mocha": "^11.7.1",
     "mocha-helpers": "^11.0.1",
     "sinon": "^22.0.0",
-    "standard-node-template": "8.0.0"
+    "standard-node-template": "8.1.0"
   },
+  "type": "module",
   "engines": {
     "node": ">=22.11"
   }
