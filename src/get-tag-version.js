@@ -1,4 +1,3 @@
-'use strict';
 
 const _getTagVersion = require('boilerplate-update/src/get-tag-version');
 

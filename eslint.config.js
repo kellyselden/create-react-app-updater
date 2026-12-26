@@ -1,11 +1,9 @@
-'use strict';
-
-const {
+import {
   defineConfig,
-} = require('eslint/config');
+} from 'eslint/config';
 
-const config = require('@kellyselden/eslint-config');
+import config from '@kellyselden/eslint-config';
 
-module.exports = defineConfig([
+export default defineConfig([
   config,
 ]);

@@ -1,4 +1,3 @@
-'use strict';
 
 const getProjectType = require('./get-project-type');
 const getPackageVersions = require('./get-package-versions');

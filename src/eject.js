@@ -1,7 +1,6 @@
-'use strict';
 
 const semver = require('semver');
-const { spawn } = require('child_process');
+const { spawn } = require('node:child_process');
 
 async function eject({
   reactScriptsVersion,

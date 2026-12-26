@@ -1,5 +1,4 @@
 #!/usr/bin/env node
-'use strict';
 
 const createReactAppUpdater = require('../src');
 const args = require('../src/args');
