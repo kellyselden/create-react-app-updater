@@ -47,6 +47,7 @@
     "sinon": "^22.0.0",
     "standard-node-template": "8.1.0"
   },
+  "type": "module",
   "engines": {
     "node": ">=22.11"
   }
