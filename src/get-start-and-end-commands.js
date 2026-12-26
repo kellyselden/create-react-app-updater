@@ -1,6 +1,5 @@
-'use strict';
 
-const path = require('path');
+const path = require('node:path');
 const utils = require('./utils');
 const getTimes = require('boilerplate-update/src/get-times');
 const getVersionAsOf = require('boilerplate-update/src/get-version-as-of');

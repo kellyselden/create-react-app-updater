@@ -1,4 +1,3 @@
-'use strict';
 
 const semver = require('semver');
 const pacote = require('pacote');
